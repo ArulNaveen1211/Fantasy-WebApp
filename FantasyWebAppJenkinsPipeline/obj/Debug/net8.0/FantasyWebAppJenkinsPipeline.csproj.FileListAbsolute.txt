@@ -25,7 +25,6 @@ D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebAppJ
 D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebAppJenkinsPipeline\obj\Debug\net8.0\staticwebassets.build.json.cache
 D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebAppJenkinsPipeline\obj\Debug\net8.0\staticwebassets.development.json
 D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebAppJenkinsPipeline\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebAppJenkinsPipeline\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebAppJenkinsPipeline\obj\Debug\net8.0\FantasyWebAppJenkinsPipeline.dll
 D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebAppJenkinsPipeline\obj\Debug\net8.0\refint\FantasyWebAppJenkinsPipeline.dll
 D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebAppJenkinsPipeline\obj\Debug\net8.0\FantasyWebAppJenkinsPipeline.pdb

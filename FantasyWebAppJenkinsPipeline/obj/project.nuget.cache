@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "JsXyxRo2cTs=",
+  "dgSpecHash": "rv8nv4YZ1mo=",
   "success": true,
   "projectFilePath": "D:\\L1 core topics\\Jenkins and DevOps\\FantasyWebAppJenkinsPipeline\\FantasyWebAppJenkinsPipeline\\FantasyWebAppJenkinsPipeline.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\arul.arulthomas\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
   "logs": []
 }

@@ -98,13 +98,3 @@ D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebApp.
 D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebApp.Test\obj\Debug\net8.0\FantasyWebApp.Test.pdb
 D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebApp.Test\obj\Debug\net8.0\FantasyWebApp.Test.genruntimeconfig.cache
 D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebApp.Test\obj\Debug\net8.0\ref\FantasyWebApp.Test.dll
-D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebApp.Test\bin\Debug\net8.0\CoverletSourceRootsMapping_FantasyWebApp.Test
-D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebApp.Test\bin\Debug\net8.0\FantasyWebAppJenkinsPipeline.deps.json
-D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebApp.Test\bin\Debug\net8.0\FantasyWebAppJenkinsPipeline.runtimeconfig.json
-D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebApp.Test\bin\Debug\net8.0\appsettings.Development.json
-D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebApp.Test\bin\Debug\net8.0\appsettings.json
-D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebApp.Test\bin\Debug\net8.0\FantasyWebAppJenkinsPipeline.staticwebassets.runtime.json
-D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebApp.Test\bin\Debug\net8.0\FantasyWebAppJenkinsPipeline.staticwebassets.endpoints.json
-D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebApp.Test\bin\Debug\net8.0\FantasyWebAppJenkinsPipeline.exe
-D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebApp.Test\bin\Debug\net8.0\FantasyWebAppJenkinsPipeline.dll
-D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebApp.Test\bin\Debug\net8.0\FantasyWebAppJenkinsPipeline.pdb

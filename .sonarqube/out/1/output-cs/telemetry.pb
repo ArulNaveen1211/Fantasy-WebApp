@@ -1,0 +1,1 @@
+™R‚D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebAppJenkinsPipeline\FantasyWebAppJenkinsPipeline.csproj¢net8.0òCSharp12

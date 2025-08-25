@@ -1,0 +1,1 @@
+„RnD:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebApp.Test\FantasyWebApp.Test.csproj¢net8.0òCSharp12
