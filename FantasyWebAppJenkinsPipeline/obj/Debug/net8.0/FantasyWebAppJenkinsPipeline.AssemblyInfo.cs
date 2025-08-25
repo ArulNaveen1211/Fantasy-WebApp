@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FantasyWebAppJenkinsPipeline")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c2401f691de2f4cde77884e01bd4749ce2eb7840")]
 [assembly: System.Reflection.AssemblyProductAttribute("FantasyWebAppJenkinsPipeline")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FantasyWebAppJenkinsPipeline")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

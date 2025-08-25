@@ -31,3 +31,4 @@ D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebAppJ
 D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebAppJenkinsPipeline\obj\Debug\net8.0\FantasyWebAppJenkinsPipeline.pdb
 D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebAppJenkinsPipeline\obj\Debug\net8.0\FantasyWebAppJenkinsPipeline.genruntimeconfig.cache
 D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebAppJenkinsPipeline\obj\Debug\net8.0\ref\FantasyWebAppJenkinsPipeline.dll
+D:\L1 core topics\Jenkins and DevOps\FantasyWebAppJenkinsPipeline\FantasyWebAppJenkinsPipeline\obj\Debug\net8.0\FantasyWebAppJenkinsPipeline.sourcelink.json

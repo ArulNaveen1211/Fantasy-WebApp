@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\L1 core topics\\Jenkins and DevOps\\FantasyWebAppJenkinsPipeline\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{20192391-734C-4A65-A8FE-865515D98BB5}|FantasyWebApp.Test\\FantasyWebApp.Test.csproj|d:\\l1 core topics\\jenkins and devops\\fantasywebappjenkinspipeline\\fantasywebapp.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20192391-734C-4A65-A8FE-865515D98BB5}|FantasyWebApp.Test\\FantasyWebApp.Test.csproj|solutionrelative:fantasywebapp.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{1D904F68-BE6E-49B7-9D4C-6D215CD0337A}|FantasyWebAppJenkinsPipeline\\FantasyWebAppJenkinsPipeline.csproj|d:\\l1 core topics\\jenkins and devops\\fantasywebappjenkinspipeline\\fantasywebappjenkinspipeline\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{1D904F68-BE6E-49B7-9D4C-6D215CD0337A}|FantasyWebAppJenkinsPipeline\\FantasyWebAppJenkinsPipeline.csproj|solutionrelative:fantasywebappjenkinspipeline\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
@@ -14,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -25,8 +29,25 @@
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\L1 core topics\\Jenkins and DevOps\\FantasyWebAppJenkinsPipeline\\FantasyWebApp.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "FantasyWebApp.Test\\UnitTest1.cs",
+              "ToolTip": "D:\\L1 core topics\\Jenkins and DevOps\\FantasyWebAppJenkinsPipeline\\FantasyWebApp.Test\\UnitTest1.cs",
+              "RelativeToolTip": "FantasyWebApp.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T05:18:10.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\L1 core topics\\Jenkins and DevOps\\FantasyWebAppJenkinsPipeline\\FantasyWebAppJenkinsPipeline\\Pages\\Index.cshtml",
               "RelativeDocumentMoniker": "FantasyWebAppJenkinsPipeline\\Pages\\Index.cshtml",
@@ -36,10 +57,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-08-25T04:31:48.512Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
             }
           ]
         }
